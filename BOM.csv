@@ -1,0 +1,14 @@
+variant,ref,part,qty,unit_cad,source
+Pi,B1,Raspberry Pi 5 4GB starter kit,1,228.95,https://www.pishop.ca/product/raspberry-pi-5-starter-kit-4gb/
+Jetson,B2,NVIDIA Jetson Orin Nano Super developer kit,1,899.99,https://www.canadacomputers.com/en/barebones-mini-pcs/267615/nvidia-jetson-orin-nano-super-developer-kit-945-13766-0000-000.html
+Shared,B3,Pimoroni MLX90640 standard 55 degree breakout,1,86.95,https://www.pishop.ca/product/mlx90640-thermal-camera-breakout/
+Shared,B4,SparkFun HX711 SEN-13879,1,17.45,https://www.pishop.ca/product/sparkfun-load-cell-amplifier-hx711/
+Shared,B5,Raspberry Pi Pico 2 with headers,1,,PiShop Canada - verify header option
+Shared,B6,Single-point full-bridge load cell and metal platform,1,,Select for loaded bin plus platform and permitted eccentric loading
+Shared,B7,USB data cable and strain relief,1,,Match Pico and host connectors
+Shared,B8,Independent overhead support and electronics enclosure,1,,Size on site
+Shared,B9,Reference platform scale and check weights,1,,Prefer borrowing calibrated university equipment
+Shared,B10,Infrared spot thermometer with documented spot size,1,,Borrow or quote in Egypt
+Optional,B11,Contact probe for bedding core,1,,Record depth separately
+Both options,B12,Storage and compatible power supplies,1,,Check kit contents and Egyptian mains plug before ordering
+Optional,B13,CO2 or ammonia instrument,1,,Select instrument range and calibration only after defining a gas study

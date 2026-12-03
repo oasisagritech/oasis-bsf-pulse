@@ -1,0 +1,1 @@
+timestamp_iso8601,bin_id,session,frame_timestamp,surface_patch_x_px,surface_patch_y_px,ir_reference_c,core_probe_c,gross_scale_kg,feed_added_kg,water_added_kg,drainage_removed_kg,larvae_removed_kg,residue_removed_kg,evaporation_estimate_kg,evaporation_method,notes
