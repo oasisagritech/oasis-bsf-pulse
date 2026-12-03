@@ -1,7 +1,7 @@
 # BSF-Pulse
 An Oasis Agritech single-bin black soldier fly monitoring prototype for a future university pilot in Egypt. The university, bin geometry, budget and study dates remain open. The software demonstration uses synthetic data. Physical assembly and field validation are pending.
 
-[Project page](https://oasisagritech.org/products/bsf-pulse/) · [Project repository](https://github.com/haddad32-cyber/oasis-bsf-pulse)
+[Project page](https://oasisagritech.org/products/bsf-pulse/) · [Project repository](https://github.com/oasisagritech/oasis-bsf-pulse)
 
 ## Start offline
 Unzip the kit and open index.html in a browser. Change warming, feed, evaporation or harvest. Each of the 768 cells represents one simulated surface reading. The mass display applies an event balance to a starting gross mass of 8 kg. Temperature and mass controls are independent. Save field data separately in field-log.csv.
