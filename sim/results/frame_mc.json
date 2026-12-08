@@ -1,0 +1,13 @@
+{
+  "note": "Predicted from an assumed surface and noise; not measured.",
+  "peak_bias_c": {
+    "noise 0.1": 0.005699999999999908,
+    "noise 0.25": 0.11533333333333329,
+    "noise 0.5": 0.4284999999999998
+  },
+  "mean_bias_c": {
+    "rim 0.0": -0.0004273721891198079,
+    "rim 0.125": -1.000668344411342,
+    "rim 0.25": -2.002127719411342
+  }
+}
