@@ -18,12 +18,16 @@ clock = digitalio.DigitalInOut(board.GP7)
 clock.switch_to_output(value=False)
 scale = AnalogIn(HX711(data, clock), HX711.CHAN_A_GAIN_128)
 frame = [0.0] * 768
+seq = 0  # numbers each sent reading, so the logger can see gaps and restarts
 while True:
     if usb_cdc.data.connected:
         try:
             camera.getFrame(frame)
-            record = {"counts": scale.value, "surface_c": [round(t, 2) for t in frame]}
+            uptime_ms = time.monotonic_ns() // 1_000_000  # when the frame was read, device clock
+            record = {"seq": seq, "uptime_ms": uptime_ms, "counts": scale.value,
+                      "surface_c": [round(t, 2) for t in frame]}
             usb_cdc.data.write((json.dumps(record) + "\n").encode())
+            seq += 1
         except (ValueError, RuntimeError, OSError) as error:
             print("Sample skipped", error)
     time.sleep(1)

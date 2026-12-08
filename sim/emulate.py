@@ -114,7 +114,8 @@ def _modules(bin_: Bin, clock, out: io.BytesIO, console: list):
     hx_pkg = types.ModuleType("adafruit_hx711")
     hx_mod = types.SimpleNamespace(HX711=HX711)
     ain_mod = types.SimpleNamespace(AnalogIn=AnalogIn)
-    time_mod = types.SimpleNamespace(sleep=clock.sleep, monotonic=lambda: clock.now)
+    time_mod = types.SimpleNamespace(sleep=clock.sleep, monotonic=lambda: clock.now,
+                                monotonic_ns=lambda: int(clock.now * 1e9))
     return {"board": board, "busio": busio, "digitalio": digitalio, "usb_cdc": usb_cdc,
             "adafruit_mlx90640": mlx, "adafruit_hx711": hx_pkg, "adafruit_hx711.hx711": hx_mod,
             "adafruit_hx711.analog_in": ain_mod, "time": time_mod}
