@@ -1,5 +1,6 @@
 """CircuitPython on Raspberry Pi Pico 2. Stream uncalibrated measurements."""
 import json
+import os
 import time
 import board
 import busio
@@ -19,12 +20,13 @@ clock.switch_to_output(value=False)
 scale = AnalogIn(HX711(data, clock), HX711.CHAN_A_GAIN_128)
 frame = [0.0] * 768
 seq = 0  # numbers each sent reading, so the logger can see gaps and restarts
+boot_id = "%08x" % int.from_bytes(os.urandom(4), "big")  # new at every power-up or reset
 while True:
     if usb_cdc.data.connected:
         try:
             camera.getFrame(frame)
             uptime_ms = time.monotonic_ns() // 1_000_000  # when the frame was read, device clock
-            record = {"seq": seq, "uptime_ms": uptime_ms, "counts": scale.value,
+            record = {"boot_id": boot_id, "seq": seq, "uptime_ms": uptime_ms, "counts": scale.value,
                       "surface_c": [round(t, 2) for t in frame]}
             usb_cdc.data.write((json.dumps(record) + "\n").encode())
             seq += 1

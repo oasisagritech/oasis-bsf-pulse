@@ -27,6 +27,8 @@ def test_firmware_stream_is_archived_with_the_right_mass(tmp_path):
     assert all(len(r["surface_c"]) == 768 for r in rows)
     assert all(r["mass_kg"] == pytest.approx(8.0, abs=0.01) for r in rows)
     assert all(r["peak_c"] >= r["mean_c"] for r in rows)
+    assert len({r["boot_id"] for r in rows}) == 1
+    assert [r["seq"] for r in rows] == list(range(rows[0]["seq"], rows[0]["seq"] + len(rows)))
 
 
 def test_one_record_about_every_two_seconds_and_about_9_mb_an_hour():
