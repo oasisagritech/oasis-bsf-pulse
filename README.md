@@ -31,3 +31,9 @@ Before collection record bin dimensions, tare, lid state, camera height and angl
 
 ## Hardware sources
 Consult the [thermal breakout listing](https://www.pishop.ca/product/mlx90640-thermal-camera-breakout/), [SparkFun amplifier listing](https://www.pishop.ca/product/sparkfun-load-cell-amplifier-hx711/) and [CircuitPython HX711 example](https://docs.circuitpython.org/projects/hx711/en/latest/examples.html).
+
+## License
+
+- Software: MIT, see [LICENSE](LICENSE).
+- Hardware design (the CAD in [hardware/](hardware/) and the parts list, [BOM.csv](BOM.csv)): CERN Open Hardware Licence Version 2, Permissive (CERN-OHL-P-2.0), see [LICENSE-HARDWARE.txt](LICENSE-HARDWARE.txt).
+- Documentation (this README and the other written guides, protocols and data sheets): Creative Commons Attribution 4.0 (CC BY 4.0), see [LICENSE-DOCS.txt](LICENSE-DOCS.txt).
