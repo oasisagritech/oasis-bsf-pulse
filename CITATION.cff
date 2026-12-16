@@ -4,7 +4,7 @@ message: If you use this work, please cite it as below.
 type: software
 title: 'BSF-Pulse: black soldier fly bin monitoring kit'
 abstract: An offline black soldier fly larvae bin monitor using surface thermal imaging and bin mass,
-  with a university pilot kit for Raspberry Pi or NVIDIA Jetson. It is a research prototype; its readings
+  with a university pilot kit for Raspberry Pi. It is a research prototype; its readings
   have not yet been compared with harvest records.
 authors:
 - given-names: Hicham
