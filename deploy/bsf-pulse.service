@@ -1,0 +1,17 @@
+[Unit]
+Description=BSF-Pulse bin logger
+After=time-sync.target
+
+[Service]
+Type=simple
+User=bsfpulse
+ExecStart=/opt/bsf-pulse/deploy/run_session.sh
+# A USB disconnect or crash ends the session with an error; the logger restarts in a new file.
+# A clean stop (systemctl stop) does not restart it.
+Restart=on-failure
+RestartSec=30
+StartLimitIntervalSec=0
+KillSignal=SIGINT
+
+[Install]
+WantedBy=multi-user.target

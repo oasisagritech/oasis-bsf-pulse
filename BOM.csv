@@ -1,13 +1,19 @@
-variant,ref,part,qty,unit_usd,source
-Pi,B1,Raspberry Pi 5 4GB starter kit,1,164.84,https://www.pishop.ca/product/raspberry-pi-5-starter-kit-4gb/
-Shared,B3,Pimoroni MLX90640 standard 55 degree breakout,1,62.60,https://www.pishop.ca/product/mlx90640-thermal-camera-breakout/
-Shared,B4,SparkFun HX711 SEN-13879,1,12.56,https://www.pishop.ca/product/sparkfun-load-cell-amplifier-hx711/
-Shared,B5,Raspberry Pi Pico 2 with headers,1,,PiShop - verify header option
-Shared,B6,Single-point full-bridge load cell and metal platform,1,,Select for loaded bin plus platform and permitted eccentric loading
-Shared,B7,USB data cable and strain relief,1,,Match Pico and host connectors
-Shared,B8,Independent overhead support and electronics enclosure,1,,Size on site
-Shared,B9,Reference platform scale and check weights,1,,Prefer borrowing calibrated university equipment
-Shared,B10,Infrared spot thermometer with documented spot size,1,,Borrow or quote in Egypt
-Optional,B11,Contact probe for bedding core,1,,Record depth separately
-Both options,B12,Storage and compatible power supplies,1,,Check kit contents and Egyptian mains plug before ordering
-Optional,B13,CO2 or ammonia instrument,1,,Select instrument range and calibration only after defining a gas study
+variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
+Pi build,B1,Raspberry Pi 5 2 GB,"Adafruit 6007; logs USB frames only, so 2 GB is enough. List price $77.50 since 1 Oct 2026",1,77.5,90,Adafruit / DigiKey / Raspberry Pi approved reseller
+Pi build,B1a,Raspberry Pi 15 W USB-C power supply,"Adafruit 4298, 5.1 V 3 A; enough for a Pi 5 that powers only the Pico",1,8.74,10,Adafruit / DigiKey
+Pi build,B1b,Raspberry Pi RTC battery,SC1163: rechargeable Panasonic ML-2020 on the Pi 5 BAT connector; keeps UTC through power cuts,1,5,8,SparkFun 23590 / Raspberry Pi approved reseller
+Pi build,B1c,SanDisk High Endurance microSD 32 GB,SDSQQNR-032G-GN6IA,1,8,12,Amazon US / B&H
+Pi build,B3,"Adafruit 4407 MLX90640 thermal camera breakout, 55°","32 × 24 pixels, I²C 0x33, 3–5 V, STEMMA QT",1,74.95,80,Adafruit / DigiKey
+Pi build,B3a,STEMMA QT to female header cable 150 mm,Adafruit 4397: thermal camera to Pico GP4/GP5,1,0.95,2,Adafruit / DigiKey
+Pi build,B4,SparkFun SEN-13879 HX711 load cell amplifier,Tie VCC and VDD both to the Pico's 3V3 OUT,1,11.5,12.5,SparkFun / DigiKey
+Pi build,B5,Raspberry Pi Pico 2 H,SC1632: Pico 2 with pre-soldered headers,1,6,7,DigiKey / Adafruit
+Pi build,B5a,Female–female jumper wires 20 × 6 in,Adafruit 1950: HX711 to Pico,1,1.95,3,Adafruit
+Pi build,B6,"Tedea-Huntleigh 1042-0100 single-point load cell, 100 kg","Aluminium, IP66, platform up to 400 × 400 mm; check the bin's gross mass first",1,120,220,Vishay Precision Group US distributor (confirm price)
+Pi build,B6a,6061 aluminium plate 16 × 16 × 1/4 in,"Two plates: base and bin platform, drilled for the cell; add 2 mm spacers",2,25,40,OnlineMetals / McMaster-Carr
+Pi build,B7,USB A to micro-B cable 3 ft,Adafruit 592: Pi to Pico data; tie it to the cable saddle,1,2.95,4,Adafruit
+Pi build,B8,Hammond 1590WE die-cast aluminium box,"IP65, 188 × 120 × 82 mm, holds the Pi 5 and Pico",1,22,30,DigiKey HM596-ND / Mouser
+Pi build,B8a,"Strut channel 1-5/8 in, 10 ft, with two floor bases","Independent overhead support for the camera, not touching the scale",1,40,70,Home Depot / Lowe's (Superstrut or Unistrut)
+Pi build,B9,Reference platform scale and check weights,Borrow calibrated university equipment; record its certificate,1,,,Borrow
+Pi build,B10,Fluke 62 MAX+ infrared thermometer,"12:1 distance-to-spot, adjustable emissivity, ±1 °C or ±1 %",1,120,150,Fluke / Grainger / Amazon US
+Optional,B11,Contact probe for bedding core,Record depth separately,1,,,Select with the study
+Optional,B13,CO2 or ammonia instrument,Select instrument range and calibration only after defining a gas study,1,,,Select with the study
