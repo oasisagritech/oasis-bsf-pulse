@@ -8,7 +8,7 @@ Pi build,B3a,STEMMA QT to female header cable 150 mm,Adafruit 4397: thermal came
 Pi build,B4,SparkFun SEN-13879 HX711 load cell amplifier,Tie VCC and VDD both to the Pico's 3V3 OUT,1,11.5,12.5,SparkFun / DigiKey
 Pi build,B5,Raspberry Pi Pico 2 H,SC1632: Pico 2 with pre-soldered headers,1,6,7,DigiKey / Adafruit
 Pi build,B5a,Female–female jumper wires 20 × 6 in,Adafruit 1950: HX711 to Pico,1,1.95,3,Adafruit
-Pi build,B6,"Tedea-Huntleigh 1042-0100 single-point load cell, 100 kg","Aluminium, IP66, platform up to 400 × 400 mm; check the bin's gross mass first",1,120,220,Vishay Precision Group US distributor (confirm price)
+Pi build,B6,"Tedea-Huntleigh 1042-0100 single-point load cell, 100 kg","Aluminium, IP66, platform up to 400 × 400 mm; check the bin's gross mass first",1,190,220,"Rice Lake (US) list price $190 for the 1042 100 kg cell (part 40689), checked 2026-12-17"
 Pi build,B6a,6061 aluminium plate 16 × 16 × 1/4 in,"Two plates: base and bin platform, drilled for the cell; add 2 mm spacers",2,25,40,OnlineMetals / McMaster-Carr
 Pi build,B7,USB A to micro-B cable 3 ft,Adafruit 592: Pi to Pico data; tie it to the cable saddle,1,2.95,4,Adafruit
 Pi build,B8,Hammond 1590WE die-cast aluminium box,"IP65, 188 × 120 × 82 mm, holds the Pi 5 and Pico",1,22,30,DigiKey HM596-ND / Mouser
