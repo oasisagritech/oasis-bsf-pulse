@@ -1,0 +1,12 @@
+{
+  "cable-saddle": {
+    "volume": 1538.4,
+    "bed_area": 389.9,
+    "overhang": 48.0,
+    "size": [
+      34.0,
+      12.0,
+      7.4
+    ]
+  }
+}

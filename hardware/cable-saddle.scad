@@ -1,4 +1,6 @@
 // Millimetres. An M3 screw secures each foot to an independent rail.
+// Revision 3 (2026-12-18): waisted foot with rounded screw ends and fillets, chamfered bed edge,
+// rounded bridge; same screw holes, tie slot, width, length and height.
 tie_width = 4;
 tie_thickness = 2;
 foot_length = 34;
@@ -7,11 +9,36 @@ base = 3;
 wall = 2.4;
 screw_clearance = 3.4;
 $fn = 40;
+eps = 0.05;
+bx = tie_width + 2*wall;                 // bridge length along x (8.8)
+bh = base + tie_thickness + wall;        // overall height (7.4)
+module rr2d(w, d, r) {   // rounded rectangle, centred (hull of four circles)
+  rr = min(r, w/2, d/2);
+  hull() for (sx = [-1, 1], sy = [-1, 1]) translate([sx*(w/2 - rr), sy*(d/2 - rr)]) circle(r = rr);
+}
+module foot2d() {        // screw ends 10 mm wide, 7 mm waist, full 12 mm under the bridge; filleted joins
+  offset(r = -2) offset(r = 2) union() {
+    for (x = [5, foot_length - 5]) hull() {
+      translate([x, width/2]) circle(r = 5);
+      translate([foot_length/2, width/2]) circle(r = 3.5);
+    }
+    translate([foot_length/2, width/2]) rr2d(bx, width, 2);
+  }
+}
 difference() {
     union() {
-        cube([foot_length,width,base]);
-        translate([foot_length/2-tie_width/2-wall,0,base-0.1])
-            cube([tie_width+2*wall,width,tie_thickness+wall+0.1]);
+        // foot, with a stepped 0.6 mm chamfer on the bed edge
+        for (k = [0:2]) translate([0, 0, 0.2*k]) linear_extrude(height = 0.2 + eps) offset(delta = -0.6 + 0.2*k) foot2d();
+        translate([0, 0, 0.6]) linear_extrude(height = base - 0.6) foot2d();
+        // bridge over the tie slot: rounded top edges and rounded corners in plan, standing on the foot
+        intersection() {
+            translate([foot_length/2, width, base - eps]) rotate([90, 0, 0]) linear_extrude(height = width)
+                hull() {
+                    translate([-bx/2, 0]) square([bx, 1]);
+                    for (sx = [-1, 1]) translate([sx*(bx/2 - 2.4), bh - base + eps - 2.4]) circle(r = 2.4);
+                }
+            translate([foot_length/2, width/2, 0]) linear_extrude(height = bh) rr2d(bx, width, 2);
+        }
     }
     translate([foot_length/2-tie_width/2,-1,base])
         cube([tie_width,width+2,tie_thickness]);
