@@ -32,6 +32,12 @@ Before collection record bin dimensions, tare, lid state, camera height and angl
 ## Hardware sources
 Consult the [thermal camera listing](https://www.adafruit.com/product/4407), [SparkFun amplifier listing](https://www.sparkfun.com/sparkfun-load-cell-amplifier-hx711.html) and [CircuitPython HX711 example](https://docs.circuitpython.org/projects/hx711/en/latest/examples.html).
 
+## Cite
+
+Haddad H. (2026). BSF-Pulse v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847319
+
+This DOI always resolves to the latest archived version.
+
 ## License
 
 - Software: MIT, see [LICENSE](LICENSE).
