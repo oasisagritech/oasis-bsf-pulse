@@ -1,0 +1,54 @@
+# SPDX-FileCopyrightText: 2026 Hicham Haddad (Oasis Agritech)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Open Know-How (OKH) manifest, format v2.4 from the Internet of Production Alliance
+# (https://github.com/iop-alliance/OpenKnowHow). It lists, in machine-readable form, where the
+# documentation that DIN SPEC 3105-1 and the OSHWA definition ask for lives in this repository,
+# so that open hardware search engines and reviewers can find it.
+
+okhv = "2.4"
+name = "BSF-Pulse"
+repo = "https://github.com/oasisagritech/oasis-bsf-pulse"
+version = "0.1.0"
+release = "https://doi.org/10.5281/zenodo.24847319"
+license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
+licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+organization = "Oasis Agritech"
+function = "Map surface heat and track gross bin weight. Explore a simulated bin and download the Raspberry Pi pilot kit. Research design at technology readiness level 2: not yet field-tested."
+documentation-language = "en"
+technology-readiness-level = "OTRL-2"
+documentation-readiness-level = "ODRL-2"
+publication = "https://doi.org/10.5281/zenodo.24847319"
+readme = "README.md"
+contribution-guide = ".github/CONTRIBUTING.md"
+bom = "BOM.csv"
+manufacturing-instructions = "hardware/README.md"
+source = ["hardware/cable-saddle.scad"]
+
+[[image]]
+location = "hardware/preview.png"
+depicts = "Preview of the BSF-Pulse design"
+
+[[part]]
+name = "cable saddle"
+tsdc = "3DP"
+source = "hardware/cable-saddle.scad"
+export = ["hardware/cable-saddle.stl"]
+[part.outer-dimensions]
+width = 34.0
+depth = 12.0
+height = 7.4
+
+[[part]]
+name = "cable saddle"
+tsdc = "3DP"
+source = "hardware/cable-saddle.scad"
+export = ["hardware/stl/cable-saddle.stl"]
+[part.outer-dimensions]
+width = 34.0
+depth = 12.0
+height = 7.4
+
+[[software]]
+release = "https://doi.org/10.5281/zenodo.24847319"
+installation-guide = "README.md"
