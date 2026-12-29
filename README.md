@@ -1,4 +1,6 @@
 # BSF-Pulse
+
+**Prototype (TRL 2)** · bench validation pending. This is the stage shown on [oasisagritech.org](https://oasisagritech.org/products/bsf-pulse/).
 An Oasis Agritech single-bin black soldier fly monitoring prototype for a future university pilot in Egypt. The university, bin geometry, budget and study dates remain open. The software demonstration uses synthetic data. Physical assembly and field validation are pending.
 
 [Project page](https://oasisagritech.org/products/bsf-pulse/) · [Project repository](https://github.com/oasisagritech/oasis-bsf-pulse) · [Pass/fail limits](LIMITS.md) · [Virtual build](sim/README.md)
@@ -34,7 +36,7 @@ Consult the [thermal camera listing](https://www.adafruit.com/product/4407), [Sp
 
 ## Cite
 
-Haddad H. (2026). BSF-Pulse v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847319
+Haddad H. (2026). BSF-Pulse v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847319
 
 This DOI always resolves to the latest archived version.
 

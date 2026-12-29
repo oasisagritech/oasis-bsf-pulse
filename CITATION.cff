@@ -4,14 +4,14 @@ message: If you use this work, please cite it as below.
 type: software
 title: 'BSF-Pulse: black soldier fly bin monitoring kit'
 abstract: An offline black soldier fly larvae bin monitor using surface thermal imaging and bin mass,
-  with a university pilot kit for Raspberry Pi. It is a research prototype; its readings
-  have not yet been compared with harvest records.
+  with a university pilot kit for Raspberry Pi. It is a research prototype; its readings have not yet
+  been compared with harvest records.
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.1.0
+version: 0.2.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-bsf-pulse
 url: https://oasisagritech.org/products/bsf-pulse/
